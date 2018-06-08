@@ -1,0 +1,1 @@
+An ore that mines into Geodes
